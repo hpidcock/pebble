@@ -19,6 +19,7 @@ import (
 	"os"
 
 	"github.com/canonical/pebble/internals/cli"
+	_ "github.com/canonical/pebble/internals/init"
 )
 
 func main() {
